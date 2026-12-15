@@ -18,13 +18,13 @@
 
 ## 👨‍💻 About Me
 
-- 👋 Hi, I'm **Shopnil Hawlader**.
-- 💻 Python Full Stack Developer.
-- 🌱 Passionate about building real-world web applications.
-- ⚙️ Working with Django, Django REST Framework and React.
-- 🎨 Interested in clean UI, responsive design and user experience.
-- 🚀 Continuously improving my development skills.
-- 🤝 Interested in collaboration and new opportunities.
+-  Hi, I'm **Shopnil Hawlader**.
+-  Python Full Stack Developer.
+-  Passionate about building real-world web applications.
+-  Working with Django, Django REST Framework and React.
+-  Interested in clean UI, responsive design and user experience.
+-  Continuously improving my development skills.
+-  Interested in collaboration and new opportunities.
 
 ---
 
