@@ -1,63 +1,141 @@
 
 <div align="center">
-  <h1>Hi there, I'm Shopnil Hawlader 👋</h1>
-  <h3>Full-Stack Web Developer | Python • Django • React</h3>
-  <p>Building scalable backend architectures and clean, user-centric web applications.</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=2ECC71&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Shopnil+Hawlader+%F0%9F%91%8B;Python+Full+Stack+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Reality+%F0%9F%9A%80" />
+
+<h3>Python Full Stack Developer | Web Developer</h3>
+
+<p>
+  I build modern, responsive and user-friendly web applications
+  using Python, Django, React and modern web technologies.
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=shopnilhawlader054-creator&label=Profile%20Views&color=2ecc71&style=flat" />
+
 </div>
 
 ---
 
-### 🧑‍💻 About Me
-- 🔭 Currently building full-stack web applications with **Django REST Framework** & **React**
-- 🌱 Focused on clean system architecture, RESTful APIs, and modern UI/UX
-- 🌐 Portfolio: [your-portfolio-link.com](https://your-portfolio-link.com)
-- 📫 Reach me at: **your.email@example.com**
+## 👨‍💻 About Me
+
+- 👋 Hi, I'm **Shopnil Hawlader**.
+- 💻 Python Full Stack Developer.
+- 🌱 Passionate about building real-world web applications.
+- ⚙️ Working with Django, Django REST Framework and React.
+- 🎨 Interested in clean UI, responsive design and user experience.
+- 🚀 Continuously improving my development skills.
+- 🤝 Interested in collaboration and new opportunities.
 
 ---
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack & Tools
 
-**Backend & Database**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+### 🎨 Frontend Development
 
-**Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite" />
+</p>
 
-**Tools & Deployment**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
+### ⚙️ Backend Development
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django" />
+</p>
 
-### 🚀 Featured Projects
+### 🗄️ Database & Development Tools
 
-| Project | Description | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **Restaurant Management System** | Role-based ordering & admin dashboard for restaurant operations. | React, Tailwind, DRF | [Live](#) • [Code](#) |
-| **E-Commerce Packaging Platform** | Custom order calculation, dynamic pricing & printable invoices. | Django, JS, Tailwind | [Live](#) • [Code](#) |
-| **Farm Ledger & Management** | Multi-role inventory, batch tracking & financial ledger system. | Django REST, React | [Live](#) • [Code](#) |
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,git,github,vscode,postman" />
+</p>
 
 ---
 
-### 📊 GitHub Analytics
+## 🚀 Featured Projects
+
+### 🍽️ Restaurant Management System
+
+A full-stack web application designed to manage restaurant operations.
+
+**Key Features**
+- Food Category & Menu Management
+- Customer Authentication
+- Shopping Cart & Checkout
+- Order Management
+- Admin Dashboard
+
+**Tech:** Python | Django REST Framework | React | SQL
+
+🔗 [View Repository](https://github.com/shopnilhawlader054-creator)
+
+### 🐔 Poultry Farm Management System
+
+A farm management solution designed to simplify poultry business operations.
+
+**Key Features**
+- Farmer Management
+- Batch Management
+- Daily Transaction Records
+- Financial & Ledger Management
+- Search & Filtering
+
+**Tech:** Python | Django | React | SQL
+
+🔗 [View Repository](https://github.com/shopnilhawlader054-creator)
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shopnilhawlader054-creator&show_icons=true&theme=merko&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shopnilhawlader054-creator&layout=compact&theme=merko&hide_border=true" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=shopnilhawlader054-creator&theme=merko&hide_border=true" />
+
 </div>
 
 ---
 
-### 🤝 Connect With Me
+## 🐍 My Contribution Activity
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-username)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/your-username)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.com)
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/shopnilhawlader054-creator/shopnilhawlader054-creator/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" />
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/shopnilhawlader054-creator">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://linkedin.com/in/shopnil-hawlader-560929418">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:shopnilhawlader054@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💚 Thanks for Visiting My Profile!
+
+**Code. Learn. Build. Repeat.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532d,50:16a34a,100:4ade80&height=120&section=footer" />
+
+</div>
